@@ -41,3 +41,9 @@ Objective is to minimize coupling and increase cohesion.
 At the most abstract level we will follow ["Unix File System"](http://homepages.uc.edu/~thomam/Intro_Unix_Text/File_System.html) model. So, SaaS's middleware state would look like:
 
 ![SaaS State Top Level Abstraction](http://homepages.uc.edu/~thomam/Intro_Unix_Text/Images/unix_file_system.png)
+
+4. Communication among the modules
+
+The communication among the modules adheres to an interface that is modeled like XML. For instance JSON or Protocol Buffers. We will be using Proto3, which allows for auto generation of code in golang.
+
+[Proto3](https://developers.google.com/protocol-buffers/docs/proto3)
