@@ -1,22 +1,38 @@
-# Introduction
+# 1 Introduction
 
-Software Architecture Tactics as learned from the experts:
+This Wiki is a guide into my personal workbook that is meant to achieve Scalbility attribute in SaaS that are developed as MVP. Moreover the Wiki also aims to achieve other architectural attributes described by standards accepted by software engineering community [1]. For instance, "Modifiability", "Security", "Performance" and "Availability".
 
-1. Design of Stateful Service?
+## 1.1 Model
 
-Core library: ETCD. ETCD, is a key-value store that holds the shared state of the system. This state is a many-to-many relationship object that is shared among microservices that have high cohesion. The shared state is meant to increase coupling among modules that work together to maintain the state object of the overall system. 
+The discussion follows a standard model of computing. This model is useful because a project with multiple functional areas goes out of the realm of comprehension pretty quickly if not documented in adherence to a simplified model. The model is an abstraction known widely as a Unix File System. A Unix file system describes the abstraction with which a simple application running on a single computer would function. The same Unix filesystem describes a multi-user multi-functional application running on a hybrid cloud.
 
-2. Modifiability of system.
+Note: [Unix Filesystem abstraction](http://homepages.uc.edu/~thomam/Intro_Unix_Text/File_System.html)
+
+## 1.2 Quantitative Analysis
+
+The quality of a SaaS system can be quantified with the help of attributes that are adopted as a standard by practising software engineers. Standard quality attributes describe how a software system would evolve from a MVP into a scalable software solution that serves the business purpose. One of the primary quality attributes of a system is its "Modifiability". Like all other attributes Modifiability is achieved with a bunch of tactics, which are the result of discovery by professional software engineers with years of experience.
+
+# 2 Modifiability
+
+The current focus is to achieve Modifiability in the Design of Stateful Service. A stateful service can be seen as a manager service for a collection of services that are designed to influence modification and use of the state of the system.
+
+Unlike Stateless services Stateful service needs to take Modifiability more seriously. This is true because a business aims to exponentially evolve the state of a business. The exponential evolution of state with minimal friction requires carefully designed constraints and provisions into a system.
+
+## 2.1 State
+
+[Core library: ETCD](https://www.redhat.com/en/blog/red-hat-contributes-etcd-cornerstone-kubernetes-cloud-native-computing-foundation). ETCD, is a key-value store that holds the shared state of the system. This state is a many-to-many relationship object that is shared among microservices that have high cohesion. The shared state is meant to increase coupling among modules that work together to maintain the state object of the overall system. 
+
+## 2.2 Tactics to achieve "Modifiability" of system.
 
    - Modifiability revolves around Module.
 Objective is to minimize coupling and increase cohesion. 
 
 2a. Cohesion. Cohesion is about "Unity of Purpose".
-2b. Coupling. Coupling is the probability that change in one module would lead to a change in other modules.
-
-If there is more coupling among certain set of modules, then these modules must be arranged in a different manner that would increase cohesion among these modules.
 
 **Tactic to improve cohesion:** Remove responsibilities that are unaffected by anticipated change. Things that do not change must be kept separately from the things that change. Common aspects of modules must be moved up in abstraction hierarchy.
+
+
+2b. Coupling. Coupling is the probability that change in one module would lead to a change in other modules.
 
 **Tactic to reduce coupling:** If module A and B have high coupling, then place intermediaries of different sort between A and B
 
