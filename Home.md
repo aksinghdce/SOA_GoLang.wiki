@@ -44,6 +44,8 @@ At the most abstract level we will follow ["Unix File System"](http://homepages.
 
 4. Communication among the modules
 
+Modules communicate among themselves to exchange information in order to collaborate on the state. The communication model must be designed in such a manner that it is backward compatible and extensible with ease.
+
 The communication among the modules adheres to an interface that is modeled like XML. For instance JSON or Protocol Buffers. We will be using Proto3, which allows for auto generation of code in golang.
 
 [Proto3](https://developers.google.com/protocol-buffers/docs/proto3)
