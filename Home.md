@@ -36,4 +36,8 @@ Objective is to minimize coupling and increase cohesion.
 
 **Tactic to reduce coupling:** If module A and B have high coupling, then place intermediaries of different sort between A and B
 
-3. 
+3. Designing State of SaaS
+
+At the most abstract level we will follow ["Unix File System"](http://homepages.uc.edu/~thomam/Intro_Unix_Text/File_System.html) model. So, SaaS's middleware state would look like:
+
+![SaaS State Top Level Abstraction](http://homepages.uc.edu/~thomam/Intro_Unix_Text/Images/unix_file_system.png)
