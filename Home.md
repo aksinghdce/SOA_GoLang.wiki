@@ -39,7 +39,7 @@ Unlike Stateless services Stateful service needs to take Modifiability more seri
 
 ## 3.1 Tactics to achieve "Modifiability" of system.
 
-![Tactics to achieve Modifiability](https://images.slideplayer.com/32/10044384/slides/slide_3.jpg)
+![Tactics to achieve Modifiability](https://image.slidesharecdn.com/sap3chapter7-140630124448-phpapp02/95/software-architecture-in-practice-chapter-7-8-638.jpg?cb=1404133011)
 
 Following tactics must be understood for why they are needed and what do they accomplish.
 
