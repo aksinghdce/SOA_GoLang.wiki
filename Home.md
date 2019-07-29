@@ -26,6 +26,17 @@ Unlike Stateless services Stateful service needs to take Modifiability more seri
 
 ![Tactics to achieve Modifiability](http://www.ece.ubc.ca/~matei/EECE417/BASS/files/05fig05.gif)
 
+Following tactics must be understood for why they are needed and what do they accomplish.
+
+- Split Module : It the module has a lot of responsibility, then divide it among multiple modules.
+- Increase Semantic Coherence : This is driven by business functions.
+- Encapsulate : Provide an explicit interface; API.
+- Use an intermediary : To break dependency between two modules A and B, introduce an intermediary between A and B. 
+- Restrict Dependencies : Restrict a modules visibility. A Singleton pattern can be put to use to achieve this. Layered architecture is an example of this.
+- Refactor
+- Abstract Common Services
+- Defer binding
+
    - Modifiability revolves around Module.
 Objective is to minimize coupling and increase cohesion. 
 
