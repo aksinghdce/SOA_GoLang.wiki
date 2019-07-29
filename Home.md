@@ -52,7 +52,10 @@ Following tactics must be understood for why they are needed and what do they ac
 - Abstract Common Services
 - Defer binding
 
-   - Modifiability revolves around Module.
+---
+**NOTE**
+
+Modifiability revolves around Module.
 Objective is to minimize coupling and increase cohesion. 
 
 2a. Cohesion. Cohesion is about "Unity of Purpose".
@@ -63,6 +66,8 @@ Objective is to minimize coupling and increase cohesion.
 2b. Coupling. Coupling is the probability that change in one module would lead to a change in other modules.
 
 **Tactic to reduce coupling:** If module A and B have high coupling, then place intermediaries of different sort between A and B
+
+---
 
 # References
 
