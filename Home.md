@@ -49,3 +49,7 @@ Modules communicate among themselves to exchange information in order to collabo
 The communication among the modules adheres to an interface that is modeled like XML. For instance JSON or Protocol Buffers. We will be using Proto3, which allows for auto generation of code in golang.
 
 [Proto3](https://developers.google.com/protocol-buffers/docs/proto3)
+
+# References
+
+[1]L. Bass, P. Clements, and R. Kazman, Software Architecture in Practice, 3rd ed. Addison-Wesley Professional, 2012. 
