@@ -4,13 +4,13 @@ This Wiki is a guide into my personal workbook that is meant to achieve Scalbili
 
 ## 1.1 Model
 
-The discussion follows a standard model of computing. This model is useful because a project with multiple functional areas goes out of the realm of comprehension pretty quickly if not documented in adherence to a simplified model. The model is an abstraction known widely as a Unix File System. A Unix file system describes the abstraction with which a simple application running on a single computer would function. The same Unix filesystem describes a multi-user multi-functional application running on a hybrid cloud.
+The discussion here follows a standard model of computing. The model is useful because any project that has multiple functional areas, goes out of the realm of comprehension pretty quickly if not documented and understood in adherence to a simplified model. The model we use is an abstraction known widely as a Unix File System. A Unix file system describes the abstraction with which any simple or complex application running on a single computer should be structured. The same Unix filesystem model can describe a multi-user multi-functional application running on a hybrid cloud.
 
 Note: [Unix Filesystem abstraction](http://homepages.uc.edu/~thomam/Intro_Unix_Text/File_System.html)
 
 ## 1.2 Quantitative Analysis
 
-The quality of a SaaS system can be quantified with the help of attributes that are adopted as a standard by practising software engineers. Standard quality attributes describe how a software system would evolve from a MVP into a scalable software solution that serves the business purpose. One of the primary quality attributes of a system is its "Modifiability". Like all other attributes Modifiability is achieved with a bunch of tactics, which are the result of discovery by professional software engineers with years of experience.
+The quality of a SaaS system can be quantified with the help of attributes that are adopted as a standard by practising software engineers. Standard quality attributes describe how a software system would evolve from a MVP into a scalable software solution that serves the business purpose. One of the primary quality attributes of a system is its "Modifiability". Like all other attributes Modifiability is achieved with a bunch of tactics, which are the result of discovery by professional software engineers with their multiple years of experience.
 
 # 2 Modifiability
 
@@ -23,6 +23,8 @@ Unlike Stateless services Stateful service needs to take Modifiability more seri
 [Core library: ETCD](https://www.redhat.com/en/blog/red-hat-contributes-etcd-cornerstone-kubernetes-cloud-native-computing-foundation). ETCD, is a key-value store that holds the shared state of the system. This state is a many-to-many relationship object that is shared among microservices that have high cohesion. The shared state is meant to increase coupling among modules that work together to maintain the state object of the overall system. 
 
 ## 2.2 Tactics to achieve "Modifiability" of system.
+
+![Tactics to achieve Modifiability](http://www.ece.ubc.ca/~matei/EECE417/BASS/files/05fig05.gif)
 
    - Modifiability revolves around Module.
 Objective is to minimize coupling and increase cohesion. 
